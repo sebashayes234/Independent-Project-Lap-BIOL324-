@@ -1,1 +1,130 @@
+CLUSTAL O(1.2.4) multiple sequence alignment
 
+
+Vanilla_planifolia          ------------------------------------------------------------	0
+Ludisia_discolor            ----------------------------GGAAGTTCCATCTACAAATGGATAATACTTTT	32
+Sobralia_macrantha          ACAACTTCCCTCTAGATCTAGCTTCTGTGGAAGTTCCATCTATAAATGGATAATACTTTT	60
+Brassavola_nodosa           -------------------------------AGCTCCATCTATAAATGGATAATACTTTT	29
+Dendrobium_moniliforme      --------------------GCTTCTGTGGAAGCTCCATCTATAAATGGATAATACTTTT	40
+Dendrobium_loddigesii       -----------------------------------CCATCTATAAATGGATAATACTTTT	25
+                                                                                        
+
+Vanilla_planifolia          ------------------------------------------------------------	0
+Ludisia_discolor            GTATTTATTTTTTTTCTATGTAGATGAATTCTTTAAGGTAGCAATCCCCAATATCCAATA	92
+Sobralia_macrantha          GTATTCATAT-----ATATGTATATGAATTTTTGAAGATAGCAATCCCCCAATATCTTGT	115
+Brassavola_nodosa           GTATATGAAT-----ATA--TGAATTTTTGAACATAGAAAGCAATCCCCCAATATCTTGT	82
+Dendrobium_moniliforme      GTATGTATAT---------------GAATTTTTGAAGGTAGCAATCCCCCAATATCTTGT	85
+Dendrobium_loddigesii       GTATGTATAT---------------GAATTTTTTAAGATAGCAATCCCCCAATATCTTGT	70
+                                                                                        
+
+Vanilla_planifolia          ------------------------------------------------------------	0
+Ludisia_discolor            TGTTGGATATTGGGGATTGCTATTACTCTTCGTGCTTTGAAAACAGACATATGTATATGT	152
+Sobralia_macrantha          TCTTAGAACAAGATATTGGGGGATT-GCTATCTTGTTGGATTATTGCTATC-------TT	167
+Brassavola_nodosa           TCTTAGAACAAGATATTGGGGGATT-GCTTTCTTGTTGAATTC---------------AG	126
+Dendrobium_moniliforme      TCTTAGAACAAGATATTGGGGGATT-GCTACCTTGTTGGATTTGCATTCTT-------GG	137
+Dendrobium_loddigesii       TCTTAGAACAAGATATTGGGGGATT-GCTATCTTGTTGGATTCG---------------G	114
+                                                                                        
+
+Vanilla_planifolia          ------------------------------------------------------------	0
+Ludisia_discolor            TGAGCTAACACTTTTGCTTCTTTATCCGATTTCTCCGAATTTTCGTTCTTTATCATAAAA	212
+Sobralia_macrantha          GTTGGATTCAGGTCTAACACTTTTGCTTCTCTATCCGAATTTTCGTTCTTTATCATAA--	225
+Brassavola_nodosa           GTTC---------AGTAGGCTTTTGCTTCTCTATCCGAATTTTCGTTCTTTATCATAA--	175
+Dendrobium_moniliforme      ATTC---------AGGGGTCTTTTGCTTCTCTATCCGAATTTTCGTTCTTTATCATAA--	186
+Dendrobium_loddigesii       ATTC---------AGGGGTCTTTTGCTTCTCTATCCGAATTTTCGTTCTTTATCATAA--	163
+                                                                                        
+
+Vanilla_planifolia          -----------TTTACAAATGGATAATACTT----TATATTTTTCTTTATATGATATGAA	45
+Ludisia_discolor            GAAAGTTCTCCCCCGCCAATGAATGAT-----------AAGTGCCTAGGTGAAGTATAGT	261
+Sobralia_macrantha          --AG-TTCTCCCCCGCCAATGAATGAT-----------AAGTGCCTAGGTGAAGTATAGT	271
+Brassavola_nodosa           --AAGTTCTCCCCCGCCAATGAATGATAAGTGCCTAATAAGTGCCTAGGTGAAGTATAGT	233
+Dendrobium_moniliforme      --AAGTTCTCCCCCGCCAATGAATGATAAGTGCCTAGG-----------TGAAGTATAGT	233
+Dendrobium_loddigesii       --AAGTTCTCCCCCGCCAATGAATGATAAGTGCCTAGG-----------TGAAGTATAGT	210
+                                           * **** ** **                      *    ***   
+
+Vanilla_planifolia          TTTTTTAAGGTAGAAATTCCCCCAGTCTATTAATATTAGAATTAA---------------	90
+Ludisia_discolor            ATAAGATAAGTAAGAAAAATCTAAGTCTTAGTATATTAGTATA----------CTATAAA	311
+Sobralia_macrantha          ATAAGATAAGTCAGAAAAGTCTAAGTCTTAGTATACTAGAAA-----------AAGAAAA	320
+Brassavola_nodosa           ATAAGATAAGTCAGAAAAGTCTAAGTCTTATTAGTATTAGTATACTAGATACTAGAAAAA	293
+Dendrobium_moniliforme      ATAAGATAAGTCAGAAAAGTGAGTCTATTAGTATACT----------------AGAAAAA	277
+Dendrobium_loddigesii       ATAAGATAAGTCAGAAAAGTGAGTATATTAGTATACT----------------AGAAAAA	254
+                             *     * **   **         * *    *   *                       
+
+Vanilla_planifolia          -TATTAGACTGGGGGAATT-----TCGCTTCTGTATCCGAATTTTCGCTCTTTATCATAA	144
+Ludisia_discolor            AGACTATACCTATACTCTTACTATAAGATAAAGACTCTTAAGTTGAAATA----------	361
+Sobralia_macrantha          GAAATATACCTATACTCTTACTATAAGATAAA------------------------GACT	356
+Brassavola_nodosa           GAAATATACCTATACTCTTACTATAAGA----------------TAAAAAGATAAAGACT	337
+Dendrobium_moniliforme      GAAAGATACCTATACTCTTACTATAAGATAAAGACTCTTAAGTCTAAATACTATTAGAAA	337
+Dendrobium_loddigesii       GAAATATACCTATACTCTTACTATAAGATAAAGACTCTTAAGTCTAAATACTATTAGA--	312
+                              *  * **        **       *                                 
+
+Vanilla_planifolia          AAGTTCTCCCCCGCCAATGAAGGATAAGTGCCTAGGTGAAGTATCAGTAACAACGACTAA	204
+Ludisia_discolor            ---CTATCGAAATACTATTAAGATAAGACTTTTCACATGAATACTTAGTAGAACGACTAA	418
+Sobralia_macrantha          CTTAAGTCTAAATACTATTAAGATAAGGCTTTTCACATGAATACTTAGTAGAACGACTAA	416
+Brassavola_nodosa           CTTAAGTCTAAATACTATTAAGATAAGGCTTTTCACATGAATACTTAGTAGAACGACTAA	397
+Dendrobium_moniliforme      GACTATTAGAAAGACTATTAAGATAAGGCTTTTCACATGAATACTTAGTAGAACGACTAA	397
+Dendrobium_loddigesii       ----------AATACTATTAAGATAAGGCTTTTCACATGAATACTTAGTAGAACGACTAA	362
+                                          * ** ***   *      *      * **      * *********
+
+Vanilla_planifolia          CGACGAGATTTCTTATCTTTTTTTGTATGTCTCAAGAAAGTGTGAGTAGGTGCGAATTCT	264
+Ludisia_discolor            CGACGAGATTTATTATCATTTCTCGCATGTCTCACGAAAGTGAGAGTAGGTGCGAATTCT	478
+Sobralia_macrantha          CGACGAGATTTATTATCGTTTCTCGCGTGTCTCACGAAAGTTAGAGTAGGTGCGAATTCT	476
+Brassavola_nodosa           CGACGAGATTTATTATCGTTTCTCGCGTGTCTAACGAAAGTGAGAGTAGGTGCGAATTCT	457
+Dendrobium_moniliforme      CGACGAGATTTATTATCGTTTCTCGCGTGTCTCACGAAAGTTAGAGTAGGTGCGAATTCT	457
+Dendrobium_loddigesii       CGACGAGATTTATTATCGTTTCTCGCGTGTCTCACGAAAGTTAGAGTAGGTGCGAATTCT	422
+                            *********** ***** *** * *  ***** * ******  *****************
+
+Vanilla_planifolia          CCCAATTTGTGACCGACCATACGATCTGTTATATAAATCGGCAAATGTTCCTTTCCATTA	324
+Ludisia_discolor            CCCAATTTGTGACCGACCATACGATCTGTTATATAAATAGGTAAATGTTCCTTTCCATTA	538
+Sobralia_macrantha          CCCAATTTGTGACCGACCATACGATCTGTGATATAAATAGGTAAATGTTCCTTTCCATTA	536
+Brassavola_nodosa           CCCAATTTGTGACCGACCATACGATCTGTGATATAAATAGGTAAATGTTCCTTTCCATTA	517
+Dendrobium_moniliforme      CCCAATTTGTGACCGACCATACGATCTGTGATATAAATAGGTAAATGTTCCTTTCCATTA	517
+Dendrobium_loddigesii       CCCAATTTGTGACCGACCATACGATCTGTGATATAAATAGGTAAATGTTCCTTTCCATTA	482
+                            ***************************** ******** ** ******************
+
+Vanilla_planifolia          TGAATAGCAATTGTATGGCCCACCATTGTGGGTATAATAGTGGATGTCCGAGACCAAGTC	384
+Ludisia_discolor            TGAATAGCGATTGTATGGCCAATCATTGTGGGTATAATGGTAGATGCCCTAGACCAAGTC	598
+Sobralia_macrantha          TGAATAGCGATTGTATGGCCAATCATTGTGGGTATAATGGTAGATGCCCGAGACCAAGTC	596
+Brassavola_nodosa           TGAATAGCGATTGTATGGCCAATCATTGTGGGTATAATGGTAGATGCCCGAGACCAAGTC	577
+Dendrobium_moniliforme      TGAATAGCGATTGTATGGCCAATCATTGTGGGTATAATGGTAGATGCCCGAGACCAAGTC	577
+Dendrobium_loddigesii       TGAATAGCGATTGTATGGCCAATCATTGTGGGTATAATGGTAGATGCCCGAGACCAAGTC	542
+                            ******** *********** * *************** ** **** ** **********
+
+Vanilla_planifolia          ACTATTATTTCTTTCTTCTTACTCATGTTTAGTTTTTCAATTTTTCCCGATAAATGATTA	444
+Ludisia_discolor            ACTATTATTTCTTTCTCCTCCCTCATGTTGAGTTTTTCAATTTTTACCGATAAATGATTA	658
+Sobralia_macrantha          ACTATTATTTCTTTCTCCTCCCTCCTGTTGAGTTTTTCAATTCTTCCCGATAAATGATTA	656
+Brassavola_nodosa           ACTATGATTTCTTTCTCCCCCCTCCTGTTGAGTTTTTCAATTCTTCCCGATAAATGATTA	637
+Dendrobium_moniliforme      ACTATGATTTCTTTCTCCTCCCTCCTGTTGAGTTTTTCAATTCTTCCCGCTAAATGATTA	637
+Dendrobium_loddigesii       ACTATGATTTCTTTCTCCTCCCTCCTGTTGAGTTTTTCAATTCTTCCCGCTAAATGATTA	602
+                            ***** ********** *   *** **** ************ ** *** **********
+
+Vanilla_planifolia          GCTACAAAAGGATTTTTTTTGAGTGAACGTGTCACGGGCCGATTACT-----CCTTTTTT	499
+Ludisia_discolor            GCTACAAAAGGATTTTTTTTTAGTGAACGTGTCACGGCCGATTACTCCTTTTTTTTTTTT	718
+Sobralia_macrantha          GCTACAAAAGGATTTTTTTTTAGTGAACGTGTCACGGCTGATTACTC---CTT----TTT	709
+Brassavola_nodosa           GCTACAAAAGGATTTTTTTTTAGTGAACGTGTCACGGCTGATTACTCCTCCCT----TTT	693
+Dendrobium_moniliforme      GCTACAAAAGGATTTTTTTTTAGTGAACGTGTCACGGCTGATTACTC---CTT----TTT	690
+Dendrobium_loddigesii       GCTACAAAAGGATTTTTTTTTAGTGAACGTGTCACGGCTGATTACTC---CTT----TTT	655
+                            ******************** ****************     *              ***
+
+Vanilla_planifolia          TTACATTTTTGAAATTGGCATTCTATGTCCAATATCTCGATCTGAATCTGAAGTATAAAG	559
+Ludisia_discolor            TTACATTTTTGAAATTGGCCTTCTATGTCCAATATCTCGATCTTAATCTGAAGTATGAGG	778
+Sobralia_macrantha          TTACATTTTTTAAATTGGCATTCTATGTCCAATATCTCGATCTTAATCTGAAGTATAATG	769
+Brassavola_nodosa           TTCCATTTTTGAAATTGGCATTCTATGTCCAATATCTCGATCTTAATCTGAAGTATAATG	753
+Dendrobium_moniliforme      TTCCATTTTTTAAATTGGCATTCTATGTCCAATATCTCGATCTTAATCTGAAGTATAATG	750
+Dendrobium_loddigesii       TTCCATTTTTTAAATTGGCATTCTATGTCCAATATCTCGATCTTAATCTGAAGTATAATG	715
+                            ** ******* ******** *********************** ************ * *
+
+Vanilla_planifolia          GTAATAATAAATACAATAATGATGAATGTAAAACAGAGAAAATCCTTTAG------CTAG	613
+Ludisia_discolor            GTAAGAATCAATACAATAATGATGAATGGAAAAAATAGAAAATCC------TTTAGCTAG	832
+Sobralia_macrantha          ATGAATGGAAAAAATAGAAAAATCCTTTAGCTAGATAAGGAAGGGCGG------------	817
+Brassavola_nodosa           ATGAATGTAAAAAAGAGAAAATCCTTT-AGCTAGATAAGGAAGGG---------------	797
+Dendrobium_moniliforme      ATGAATGGAAAAAAGAGAAAATCCTTT-AGCTAGATAAGGGAAGGGGCGGATGTAGCCAA	809
+Dendrobium_loddigesii       ATGAATGGAAAAAAGAGAAAACCCTTT-AGCTAGATAAGGGAAGGGGCGGATGTAGCCAA	774
+                             * *     ** *  * **       *     * * *    *                  
+
+Vanilla_planifolia          ATAAGTGAAAGGGCGGATGTA----------------------	634
+Ludisia_discolor            AT----AAGGGAAGGG---------------------------	844
+Sobralia_macrantha          -------------------------------------------	817
+Brassavola_nodosa           -------------------------------------------	797
+Dendrobium_moniliforme      GTGGATCAAGGCAGTGGATTTGTGAATCCACCCATGGCGCGAA	852
+Dendrobium_loddigesii       GTGGATCAAGGCAGTGGATTGTGAATC----------------	801
+                                                                       
